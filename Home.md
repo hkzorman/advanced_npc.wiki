@@ -30,7 +30,7 @@ __Phase 3__: Trading: In progress
   - There are two types of traders: casual and dedicated.
     - [x] Casual traders are normal NPC which occasionaly make buy or sell offers to the player
     - [x] Dedicated traders are traders that, when talked to, always make buy and sell offers. They have a greater variety too.
-- [ ] NPCs will also be able to offer "services", for example, repairing tools, by receiving an item and a payment, and then returning a specific item. This will be a form of custom trading. More details later on.
+- [ ] NPCs will also be able to have custom trade offers, useful for example, for repairing tools. For this version, only sell custom trades are supported (NPC selling to player) with up to 4 payment items accepted. (In progress)
 
 __Phase 4__: Actions: Complete
 - [x] NPCs should be able to use chests, furnaces, doors, beds and sit on "sittable" nodes
