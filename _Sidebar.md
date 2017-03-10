@@ -1,13 +1,11 @@
-* [[Home|Home]]
-* Concepts
+* __[[Home|Home]]__
+* __Concepts__
   * Dialogues
   * Trading
   * Relationships
   * Actions & Schedules
-
 ***
-
-* Developer Documentation
+* __Developer Documentation__
   * Dialogues
   * Trading
   * Actions
