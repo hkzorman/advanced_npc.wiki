@@ -1,9 +1,9 @@
 * __[[Home|Home]]__  
 * __Concepts__
-  * [[Dialogues|Concept_Dialogues]]
-  * [[Trading|Concept_Trading]]
-  * [[Relationships|Concept_Relationships]]
-  * [[Actions & Schedules|Concept_Actions_Schedules]]
+  * [[Dialogues|Concept: Dialogues]]
+  * [[Trading|Concept: Trading]]
+  * [[Relationships|Concept: Relationships]]
+  * [[Actions & Schedules|Concept: Actions_Schedules]]
 
 ***
 
