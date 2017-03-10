@@ -1,5 +1,5 @@
-*__[[Home|Home]]__  
-*__Concepts__
+* __[[Home|Home]]__  
+* __Concepts__
   * [[Dialogues|Concept_Dialogues]]
   * [[Trading|Concept_Trading]]
   * [[Relationships|Concept_Relationships]]
@@ -7,7 +7,7 @@
 
 ***
 
-*__Developer Documentation__
+* __Developer Documentation__
   * [[Dialogues|Dev_Dialogues]]
   * [[Trading|Dev_Trading]]
   * [[Actions|Dev_Actions]]
