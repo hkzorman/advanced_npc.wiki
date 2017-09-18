@@ -10,6 +10,5 @@
 * __Developer Documentation__
   * [[Dialogues|Dev_Dialogues]]
   * [[Trading|Dev_Trading]]
-  * [[Actions|Dev_Actions]]
-  * [[Schedules|Dev_Schedules]]
+  * [[Actions & Schedules|Dev_Actions_Schedules]]
   * [[Relationships|Dev_Relationships]]
