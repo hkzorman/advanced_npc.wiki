@@ -3,7 +3,7 @@ Advanced NPC is a mod for Minetest that aims to add slightly smart NPCs to the g
 
 This wiki will be used to hold the documentation of the mod for both users and developers.
 
-###Current roadmap
+### Current roadmap
 __Version 1.0__
 
 NPCs has the following abilities:
